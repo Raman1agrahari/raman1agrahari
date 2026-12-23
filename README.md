@@ -30,7 +30,6 @@ Python, C++, JavaScript, TypeScript
 
 * AWS (EC2, S3, SES, SNS, Route 53)
 * Docker
-* Kubernetes
 * Nginx
 * GitHub Actions (CI/CD)
 
