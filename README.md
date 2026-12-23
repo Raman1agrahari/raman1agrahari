@@ -2,7 +2,7 @@
 <h3 align="center">Software Engineer | Full Stack Developer | Cloud & DevOps Enthusiast | AI & LLM Explorer</h3>
 
 * 🎓 B.Tech in Information Technology (2025)
-* 💼 6 Months Internship Experience as a MERN Stack Developer
+* 💼 1+ year Experience as a Software Engineer
 * 🔭 Currently building scalable Full Stack, Cloud, and AI-powered applications
 * 🌱 Learning Kubernetes, System Design, Advanced AWS, and LLM Engineering
 * 👨‍💻 Portfolio & Projects: https://github.com/Raman1agrahari
