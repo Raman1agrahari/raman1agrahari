@@ -12,7 +12,7 @@
 
 **Languages**
 
-* C++, JavaScript, TypeScript
+Python, C++, JavaScript, TypeScript
 
 **Frontend**
 
